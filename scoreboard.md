@@ -2,7 +2,7 @@
 
 | challenge | type | solved_by | reviewed_by | notes |
 |---|---|---|---|---|
-| 01-wiener | wiener | - | - | |
+| 01-wiener | wiener | cursor | claude-code | reproduced from clean clone; verify SOLVED |
 | 02-boneh-durfee | boneh_durfee | - | - | |
 | 03-hastad-broadcast | hastad | - | - | |
 | 04-franklin-reiter | franklin_reiter | - | - | |
